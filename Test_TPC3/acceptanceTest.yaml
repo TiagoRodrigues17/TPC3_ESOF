@@ -1,0 +1,7 @@
+appId: host.exp.exponent
+---
+- extendedWaitUntil:
+    visible: "Show Name"
+    timeout: 30000
+- tapOn: "Show Name"
+- assertVisible: "Hi! my name is Tiago Rodrigues"
